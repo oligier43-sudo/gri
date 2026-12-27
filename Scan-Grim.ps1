@@ -4,7 +4,7 @@ $grim = @(
   'grim-core','grim-image:','grim-ui','grim-ui manifest 2','grim-ui schema 1',
   'grim.debug','grim.dll','GRIM_BIND','GRIM_GAME_CHECK','GRIM_REAPER'
 )
-$rwd = @('RWD-Client','class_113671_rwd','climb2.ogg_rwd')
+$rwd = @('RWD-Client','class_113671_rwd','climb2.ogg_rwd','rwd','method_98341_rwd','rwd-spotify-media','rwd_fakelag','rwDDDD')
 $clients = [ordered]@{ 'Grim Client' = $grim; 'RWD Client' = $rwd }
 $patterns = $grim + $rwd
 
