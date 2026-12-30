@@ -1,7 +1,6 @@
 # Skan pamieci Minecrafta (tylko odczyt). Uruchom jako administrator.
 $grim = @(
-  'auth.grimclient.pl','auth.grimclient.p','grimclient.pl0Y0','grimclient.pl'
-)
+  'auth.grimclient.pl','auth.grimclient.p','grimclient.pl0Y0','grimclient.pl')
 $rwd = @('RWD-Client','class_113671_rwd','climb2.ogg_rwd','rwd','method_98341_rwd','rwd-spotify-media','rwd_fakelag','rwDDDD')
 $clients = [ordered]@{ 'Grim Client' = $grim; 'RWD Client' = $rwd }
 $patterns = $grim + $rwd
