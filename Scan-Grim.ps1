@@ -1,8 +1,6 @@
 # Skan pamieci Minecrafta (tylko odczyt). Uruchom jako administrator.
 $grim = @(
-  'Grim Reaper','grim-asset:','grim-asset:config_icon','grim-asset:music/no_artwork',
-  'grim-core','grim-image:','grim-ui','grim-ui manifest 2','grim-ui schema 1',
-  'grim.debug','grim.dll','GRIM_BIND','GRIM_GAME_CHECK','GRIM_REAPER'
+  'auth.grimclient.pl','auth.grimclient.p','grimclient.pl0Y0','grimclient.pl'
 )
 $rwd = @('RWD-Client','class_113671_rwd','climb2.ogg_rwd','rwd','method_98341_rwd','rwd-spotify-media','rwd_fakelag','rwDDDD')
 $clients = [ordered]@{ 'Grim Client' = $grim; 'RWD Client' = $rwd }
